@@ -1,4 +1,5 @@
-# FocusForge-Beta **[Version française](README.fr.md)**
+🇬🇧 English - [🇫🇷 Français](README.fr.md)
+# FocusForge-Beta
 
 **Free focus stacking software for Windows.**
 
