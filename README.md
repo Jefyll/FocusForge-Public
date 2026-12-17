@@ -1,118 +1,123 @@
-🇬🇧 English - [🇫🇷 Français](README.fr.md)
-# FocusForge-Beta
+[🇫🇷 Français](README.fr.md) · 🇬🇧 English
+
+# FocusForge
 
 **Free focus stacking software for Windows.**
 
-FocusForge is an application designed to combine multiple photographs taken at different focus distances into a single image with an extended depth of field.
+FocusForge is an application designed to combine multiple photographs taken at different focus distances to produce an image with an extended depth of field.
 
-It is intended for macro, product and landscape photography, as well as other situations where focus stacking can be useful.
+It is intended for macro photography, product photography and landscape photography, as well as any other situation where focus stacking may be useful.
 
 ---
 
-## About this project
+## About the project
 
-FocusForge started as a personal project, developed to meet my own needs in focus stacking photography.
+FocusForge originally started as a personal project, developed to meet my own focus stacking needs.
 
-As the application evolved, I decided to share it freely with other photographers who might find it useful.
+As the project evolved, I decided to share it free of charge with other photographers who might find it useful.
 
-This is an independent project, developed by one person in their spare time. It is not a commercial product or a professional software development project.
+It is an independent project, developed by a single person in their spare time. It is neither a commercial product nor a professional software development project.
 
-I share FocusForge in the hope that other photographers will enjoy using it and perhaps find it useful in their own work.
+I share FocusForge in the hope that other photographers will enjoy using it and may find it useful in their own photographic work.
 
-There is no company or development team behind this project. Development, maintenance and support depend entirely on my available time and personal capabilities.
+There is no company or development team behind this project. Development, maintenance and support depend entirely on the time I have available and my personal circumstances.
 
-Feedback, suggestions and bug reports are welcome, but please understand that:
+Feedback, suggestions and bug reports are welcome. However, please understand that:
 
-- I cannot guarantee a response to every question or request.
-- Not every suggestion or feature request can be implemented.
-- Not every reported problem can necessarily be fixed.
-- Compatibility with every camera, lens, computer or hardware configuration cannot be guaranteed.
+- I cannot guarantee that I will be able to respond to every question or request.
+- Not all suggestions or feature requests can necessarily be implemented.
+- Not all reported issues can necessarily be resolved.
+- Compatibility with all cameras, lenses, computers or hardware configurations cannot be guaranteed.
 - There is no guaranteed development schedule or commitment to release updates.
 
-The project will evolve as time and circumstances allow.
+The project will evolve depending on available time, circumstances and the feedback received.
 
 ## Features
 
-FocusForge currently includes the following features:
+FocusForge currently offers the following features:
 
 ### Focus stacking
 
-Four blending methods are available, each using a different approach:
+Four blending methods are available, each based on a different approach:
 
-- **Hybrid** – combines detail preservation with smoother results in less textured areas.
-- **Depth Map** – uses focus information to determine which source image contributes to each area.
+- **Hybrid** – combines detail preservation with smoother rendering in low-texture areas.
+- **Depth Map** – uses focus information to determine the contribution of each source image.
 - **Multi-scale Pyramid** – aims to preserve fine details and textures.
 - **Weighted Average** – produces smooth transitions between images.
 
 ### Image alignment and retouching
 
-- Automatic image alignment, including correction of small shifts, rotations, exposure differences and lens breathing.
-- Retouching using any of the aligned source images.
-- Selection of the sharpest source image with a sampling tool.
+- Automatic image alignment, including correction of minor shifts, rotations, exposure differences and lens breathing effects.
+- Retouching using any aligned source image.
+- Selection of the sharpest source image using a selection tool.
 - Comparison between blending methods and aligned source images.
 - Undo support for retouching operations.
 
 ### Processing
 
-- Quick preview at reduced resolution.
-- Reuse of image alignment between different renderings.
-- Processing of large image stacks using streaming and automatic disk caching.
+- Fast preview at reduced resolution.
+- Alignment reuse across multiple renders.
+- Streaming processing of large stacks, with automatic disk caching.
 
 ### Supported image formats
 
 - TIFF and PNG (8-bit and 16-bit).
 - JPEG and WebP.
-- RAW file support through LibRaw, with conversion to TIFF/PNG (16-bit) or JPEG.
+- RAW file support via LibRaw, with conversion to TIFF/PNG (16-bit) or JPEG.
 
-### Camera and capture features
+### Camera control and shooting
 
-- Camera control over USB for Canon EOS cameras.
-- Nikon support is experimental.
-- Capture planning to estimate the number of photographs needed for a series, including macro, product and landscape photography.
+- USB tethering for Canon EOS cameras.
+- Experimental Nikon support.
+- Planning of the number of photographs required for a series, particularly for macro, product and landscape photography.
 
-### Other features
+### Additional features
 
-- French and English interface.
+- French and English user interface.
 - Support for accented characters in file paths.
-- JSON presets.
+- JSON-based presets.
 - Command-line processing for batch operations.
 
-Features and camera compatibility may vary depending on the version and the equipment used.
+Features and camera compatibility may vary depending on the version and hardware being used.
 
-## Public beta testing
+## Versions and downloads
 
-This repository is intended for sharing public beta versions of FocusForge and collecting feedback from photographers.
+This public repository provides access to different versions of FocusForge, including both stable and beta releases.
 
-The purpose of testing is to identify problems, check compatibility with different equipment and gather suggestions for possible improvements.
+Stable releases are intended for regular use. Beta releases allow users to try improvements, new features or fixes before they may be included in a stable release.
 
-Beta versions may contain bugs, incomplete features or unexpected behaviour. They are provided for testing purposes and should not be considered fully stable releases.
+Beta releases may contain bugs, incomplete features or unexpected behaviour.
 
-Beta downloads will be made available through [GitHub Releases](../../releases).
+Downloads are available through [GitHub Releases](../../releases).
 
-Please read the release notes before installing a version.
+Please read the release notes before installing a new version to learn about changes, fixes and any known limitations.
 
 ## Feedback and discussions
 
-If you try FocusForge, your feedback is welcome.
+User feedback helps improve FocusForge over time.
+
+Whether you want to report an issue, suggest an improvement, request a feature or simply share your experience, your input is welcome.
 
 You can use:
 
 - [GitHub Issues](../../issues) to report bugs or technical problems.
-- [GitHub Discussions](../../discussions) to ask questions, share experiences or suggest improvements.
+- [GitHub Discussions](../../discussions) to exchange ideas, share experiences or suggest improvements.
 
-When reporting a problem, useful information includes:
+The main goal is to gradually improve the software, fix identified issues and, whenever possible, introduce new features.
+
+When reporting an issue, the following information may be helpful:
 
 - FocusForge version.
 - Windows version.
 - Camera and lens, if relevant.
 - Number and format of source images.
-- Steps to reproduce the problem.
+- Steps required to reproduce the issue.
 - Expected result and actual result.
 - Screenshots or error messages, if available.
 
-Please avoid uploading private photographs or RAW files unless they are genuinely necessary and you are comfortable sharing them.
+Please avoid publishing private photographs or RAW files unless they are genuinely necessary and you are comfortable sharing them.
 
-Please also understand that feedback and support are handled on a voluntary basis and that a response cannot be guaranteed.
+Feedback and support are provided on a voluntary basis. A response, a fix or the implementation of a suggestion cannot be guaranteed.
 
 ## Languages
 
@@ -120,7 +125,7 @@ The application is available in French and English.
 
 ## Project repository
 
-This public repository is dedicated to beta releases, user information and community feedback.
+This public repository is dedicated to distributing stable and beta releases of FocusForge, providing user information and facilitating discussions with the community.
 
 It does not contain the private development source code.
 
