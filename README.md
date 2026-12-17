@@ -1,12 +1,10 @@
-# FocusForge-Beta
+# FocusForge-Beta **[Version française](README.fr.md)**
 
 **Free focus stacking software for Windows.**
 
 FocusForge is an application designed to combine multiple photographs taken at different focus distances into a single image with an extended depth of field.
 
 It is intended for macro, product and landscape photography, as well as other situations where focus stacking can be useful.
-
-**[Version française](README.fr.md)**
 
 ---
 
