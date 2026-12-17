@@ -1,5 +1,6 @@
- 🇫🇷 Français - [🇬🇧 English](README.md)
-# FocusForge-Beta
+🇫🇷 Français · [🇬🇧 English](README.md)
+
+# FocusForge
 
 **Logiciel gratuit de focus stacking pour Windows.**
 
@@ -29,11 +30,11 @@ Les remarques, suggestions et signalements de problèmes sont les bienvenus. Il 
 - La compatibilité avec tous les appareils photo, objectifs, ordinateurs ou configurations matérielles ne peut pas être garantie.
 - Il n'existe aucun calendrier de développement garanti ni engagement de publication de mises à jour.
 
-Le projet évoluera en fonction du temps et des circonstances.
+Le projet évoluera en fonction du temps, des possibilités et des retours reçus.
 
 ## Fonctionnalités
 
-FocusForge propose actuellement les fonctionnalités suivantes :
+FocusForge propose notamment les fonctionnalités suivantes :
 
 ### Focus stacking
 
@@ -79,26 +80,30 @@ Quatre méthodes de fusion sont disponibles, chacune reposant sur une approche d
 
 Les fonctionnalités et la compatibilité avec les appareils photo peuvent varier selon la version et le matériel utilisé.
 
-## Bêta publique
+## Versions et téléchargements
 
-Ce dépôt est destiné à partager les versions bêta publiques de FocusForge et à recueillir les retours des photographes.
+Ce dépôt public permet de partager les différentes versions de FocusForge, qu'il s'agisse de versions stables ou de versions bêta.
 
-L'objectif des tests est d'identifier les problèmes, de vérifier la compatibilité avec différents matériels et de recueillir des suggestions d'amélioration.
+Les versions stables sont destinées à une utilisation courante. Les versions bêta permettent de tester des évolutions, de nouvelles fonctionnalités ou des corrections avant leur éventuelle intégration dans une version stable.
 
-Les versions bêta peuvent contenir des bugs, des fonctionnalités incomplètes ou des comportements inattendus. Elles sont mises à disposition à des fins de test et ne doivent pas être considérées comme des versions entièrement stabilisées.
+Les versions bêta peuvent contenir des bugs, des fonctionnalités incomplètes ou des comportements inattendus.
 
-Les téléchargements des versions bêta seront disponibles dans [GitHub Releases](../../releases).
+Les téléchargements sont disponibles dans [GitHub Releases](../../releases).
 
-Veuillez consulter les notes de version avant d'installer une nouvelle version.
+Veuillez consulter les notes de version avant d'installer une nouvelle version afin de prendre connaissance des évolutions, corrections et éventuelles limitations.
 
 ## Retours et discussions
 
-Si vous essayez FocusForge, vos remarques sont les bienvenues.
+Les retours des utilisateurs sont utiles pour faire évoluer FocusForge.
+
+Qu'il s'agisse de signaler un problème, de suggérer une amélioration, de proposer une fonctionnalité ou simplement de partager une expérience d'utilisation, les contributions sont les bienvenues.
 
 Vous pouvez utiliser :
 
 - [GitHub Issues](../../issues) pour signaler des bugs ou des problèmes techniques.
-- [GitHub Discussions](../../discussions) pour poser des questions, partager vos expériences ou proposer des améliorations.
+- [GitHub Discussions](../../discussions) pour échanger, partager vos expériences ou proposer des améliorations.
+
+L'objectif est avant tout d'améliorer progressivement le logiciel, de corriger les problèmes identifiés et, dans la mesure du possible, d'apporter de nouvelles fonctionnalités.
 
 Lors du signalement d'un problème, les informations suivantes peuvent être utiles :
 
@@ -112,7 +117,7 @@ Lors du signalement d'un problème, les informations suivantes peuvent être uti
 
 Évitez de publier des photographies privées ou des fichiers RAW, sauf s'ils sont réellement nécessaires et que vous acceptez de les partager.
 
-Merci également de comprendre que les retours et l'assistance sont traités à titre bénévole et qu'une réponse ne peut pas être garantie.
+Les retours et l'assistance sont traités à titre bénévole. Une réponse, une correction ou la mise en œuvre d'une suggestion ne peuvent pas être garanties.
 
 ## Langues
 
@@ -120,7 +125,7 @@ L'application est disponible en français et en anglais.
 
 ## Dépôt du projet
 
-Ce dépôt public est consacré aux versions bêta, aux informations destinées aux utilisateurs et aux échanges avec la communauté.
+Ce dépôt public est consacré à la distribution des versions stables et bêta de FocusForge, aux informations destinées aux utilisateurs et aux échanges avec la communauté.
 
 Il ne contient pas le code source privé du développement.
 
