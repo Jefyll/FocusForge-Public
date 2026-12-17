@@ -7,8 +7,6 @@ FocusForge est une application conçue pour combiner plusieurs photographies pri
 
 Elle est destinée à la macrophotographie, à la photographie de produit et au paysage, ainsi qu'à toute autre situation où le focus stacking peut être utile.
 
-**[English version](README.md)**
-
 ---
 
 ## À propos du projet
