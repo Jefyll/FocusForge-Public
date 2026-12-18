@@ -1,4 +1,4 @@
-[🇫🇷 Français](INSTALLATION.fr.md) · 🇬🇧 English
+[Français](INSTALLATION.fr.md) · English
 
 # Installing FocusForge
 
