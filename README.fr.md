@@ -1,4 +1,4 @@
-[English](README.md) · Français
+# Français · [English](README.md)
 
 # FocusForge
 
