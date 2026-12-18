@@ -1,61 +1,151 @@
-[Français](INSTALLATION.fr.md) · English
+## [Français](INSTALLATION.fr.md) · English
 
 # Installing FocusForge
 
-This guide explains how to download, install and run FocusForge on Windows, as well as how to handle the possible Microsoft Defender SmartScreen security warning.
+Thank you for your interest in FocusForge!
 
-## 1. Download
+This guide explains how to download, install and launch FocusForge on Windows, including the procedures to follow when Windows security features prevent the application from running.
 
-Download your preferred version of FocusForge from the official [GitHub Releases](../../releases) page.
+## 1. System requirements
 
-You can choose either a stable release or a beta release, depending on your preference.
+### Operating system
+- Windows 10 or Windows 11 (64-bit).
 
-Always make sure to download FocusForge from this official repository.
+### Memory (RAM)
+- **Minimum: 8 GB**
+- **Recommended: 16 GB or more**
 
-## 2. Extract the application
+Additional memory is recommended when working with large image stacks, particularly high-resolution photographs.
 
-1. Open the folder containing the downloaded archive.
-2. Extract its contents to a folder of your choice.
-3. Keep the extracted files together to ensure the application works correctly.
+### Disk space
+- Sufficient space for the application.
+- Additional space for source photographs, processing results and temporary files generated during image processing.
 
-FocusForge can then be launched using its executable file.
+An SSD is recommended for a smoother experience when working with large image stacks.
 
-## 3. Microsoft Defender SmartScreen warning
+## 2. Download FocusForge
 
-When launching FocusForge for the first time, Windows may display a warning such as:
+Download your preferred version from the official GitHub Releases section:
+
+[**Download FocusForge – Releases**](https://github.com/Jefyll/FocusForge-Public/releases)
+
+Always use files distributed through the repository's official releases.
+
+If the download is provided as a ZIP archive:
+
+1. Download the archive.
+2. Right-click the ZIP file.
+3. Select **Extract All**.
+4. Choose a destination folder.
+5. Open the extracted folder.
+
+Do not run the application directly from the ZIP archive.
+
+## 3. First launch: Microsoft Defender SmartScreen
+
+When launching FocusForge for the first time, Windows may display a warning titled:
 
 **"Windows protected your PC"**
 
-This warning comes from Microsoft Defender SmartScreen. It does not necessarily mean that the application contains malware.
+This message may appear because FocusForge is independently distributed software and does not currently have a digital signature recognized by Windows or sufficient application reputation.
 
-SmartScreen may display this warning because FocusForge is an independently developed application and does not yet have an established reputation with Microsoft's application reputation service.
+If you downloaded the application from the official repository, follow these steps.
 
-Before proceeding, make sure that:
+### Procedure
 
-- You downloaded FocusForge from this official GitHub repository.
-- You are using an officially published release from [GitHub Releases](../../releases).
-- The downloaded file matches the version that was published.
+1. Run the FocusForge executable.
+2. When the SmartScreen warning appears, click **More info**.
+3. Check the application name and publisher information.
+4. If you have verified the file's origin, click **Run anyway**.
 
-If you have verified the origin of the file and trust the application, you can proceed as follows:
+Windows will then allow the application to launch.
 
-1. Click **More info**.
-2. Check that the application is identified as FocusForge.
-3. Click **Run anyway** if you wish to continue.
+**Note:** If the "Run anyway" option is unavailable, do not attempt to bypass a security policy that may have been imposed by your organization. Also check that the warning is actually from SmartScreen and not Smart App Control.
 
-<text color="secondary" size="sm">The exact wording of the buttons may vary depending on your Windows version and language.</text>
+## 4. Microsoft Defender Smart App Control (SAC)
 
-**Important:** Only proceed if you have verified the origin of the downloaded file and are comfortable running it.
+Smart App Control is an additional security feature available on certain Windows 11 installations.
 
-This procedure applies only to the SmartScreen reputation warning. It does not apply to antivirus detections, quarantined files or other security alerts. Do not disable Microsoft Defender to run FocusForge.
+Unlike SmartScreen, this feature can completely prevent an application from running if it is considered untrusted.
 
-## 4. First launch
+In this situation, Windows may block FocusForge without providing an option to continue running it.
 
-Once the application has started, you can begin using FocusForge.
+### How to check whether Smart App Control is enabled
 
-Depending on the version, certain features may require specific components or hardware conditions. Please refer to the release notes for any known limitations.
+1. Open **Windows Settings**.
+2. Go to **Privacy & security**.
+3. Open **Windows Security**.
+4. Select **App & browser control**.
+5. Check the **Smart App Control settings**.
 
-## 5. Updates
+You may encounter three different states:
 
-Check the [GitHub Releases](../../releases) page regularly for new versions of FocusForge.
+- **Evaluation:** Windows evaluates applications without enforcing Smart App Control blocking.
+- **On:** Smart App Control checks applications and may block those it considers untrusted.
+- **Off:** Smart App Control is no longer enforcing this protection.
 
-Before updating, review the release notes and any specific installation instructions.
+### How to run FocusForge if Smart App Control blocks it
+
+Smart App Control does not provide an exception list to individually allow specific applications.
+
+If this protection blocks FocusForge, there is no way to override the restriction for this application alone.
+
+FocusForge is a free, independently developed and distributed project, without a paid digital code-signing certificate. As a result, this type of restriction may occur on some Windows 11 computers.
+
+**The only way to run the application in this situation is to turn off Smart App Control.**
+
+To do so:
+
+1. Open **Windows Settings**.
+2. Go to **Privacy & security**.
+3. Open **Windows Security**.
+4. Select **App & browser control**.
+5. Click **Smart App Control settings**.
+6. Select **Off**.
+7. Confirm your choice if Windows asks you to do so.
+8. Restart your computer if necessary, then try launching FocusForge again.
+
+**Important:**
+- Turning off Smart App Control reduces Windows protection against untrusted applications.
+- Depending on your Windows version, re-enabling this feature may require resetting or reinstalling Windows.
+- We do not recommend disabling this protection solely to use FocusForge. This is your decision and should be made with full awareness of the security implications.
+
+If you prefer to keep Smart App Control enabled, unfortunately, you will not be able to use FocusForge as long as this protection blocks its execution.
+
+## 5. Antivirus and other security software
+
+Other antivirus or security applications may also flag or block recently released software.
+
+If you receive a security alert:
+
+- Make sure you downloaded FocusForge from the official repository.
+- Verify that the file matches the intended release.
+- Check the alert details in your security software.
+- Do not disable your antivirus to bypass a warning.
+- Do not restore quarantined files without verifying their origin and trustworthiness.
+
+## 6. Launching FocusForge
+
+Once any security warnings have been addressed:
+
+1. Open the folder containing FocusForge.
+2. Run the application's executable file.
+3. Wait for the interface to load.
+
+No additional installation is required if the downloaded version is distributed as a standalone application.
+
+## 7. Reporting an issue
+
+If FocusForge still does not start or you encounter an installation problem, you can report it in the repository's **Issues** section.
+
+[**Report an issue – GitHub Issues**](https://github.com/Jefyll/FocusForge-Public/issues)
+
+## 8. About FocusForge
+
+FocusForge is a project originally developed for personal use and subsequently shared freely with the community.
+
+It is provided free of charge, without any guarantee of availability, universal compatibility or support.
+
+Improvements, bug fixes and new features are developed in the developer's spare time, depending on available time and resources.
+
+Thank you for your interest and for helping improve FocusForge!
