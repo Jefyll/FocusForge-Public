@@ -90,7 +90,7 @@ Les versions bêta peuvent contenir des bugs, des fonctionnalités incomplètes 
 
 Les téléchargements sont disponibles dans [GitHub Releases](../../releases).
 
-##[Guide d'installation](./INSTALLATION.fr.md) 
+## [Guide d'installation](./INSTALLATION.fr.md) 
 
 Veuillez consulter les notes de version avant d'installer une nouvelle version afin de prendre connaissance des évolutions, corrections et éventuelles limitations.
 
