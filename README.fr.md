@@ -92,6 +92,8 @@ Les téléchargements sont disponibles dans [GitHub Releases](../../releases).
 
 Veuillez consulter les notes de version avant d'installer une nouvelle version afin de prendre connaissance des évolutions, corrections et éventuelles limitations.
 
+[Guide d'installation](../INSTALLATION.md) avant votre première utilisation.
+
 ## Retours et discussions
 
 Les retours des utilisateurs sont utiles pour faire évoluer FocusForge.
