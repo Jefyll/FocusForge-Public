@@ -92,7 +92,7 @@ Downloads are available through [GitHub Releases](../../releases).
 
 Please read the release notes before installing a new version to learn about changes, fixes and any known limitations.
 
-## [Installation guide](;/INSTALLATION.md)
+## [Installation guide](./INSTALLATION.md)
 
 ## Feedback and discussions
 
