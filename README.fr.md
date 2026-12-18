@@ -89,7 +89,8 @@ Les versions stables sont destinées à une utilisation courante. Les versions b
 Les versions bêta peuvent contenir des bugs, des fonctionnalités incomplètes ou des comportements inattendus.
 
 Les téléchargements sont disponibles dans [GitHub Releases](../../releases).
-#[Guide d'installation](./INSTALLATION.md) 
+
+##[Guide d'installation](./INSTALLATION.fr.md) 
 
 Veuillez consulter les notes de version avant d'installer une nouvelle version afin de prendre connaissance des évolutions, corrections et éventuelles limitations.
 
