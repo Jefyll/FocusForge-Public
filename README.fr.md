@@ -3,6 +3,10 @@
 <h1 align="center">
   <p align="center">
     <picture>
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)"
+        srcset="assets/brand/stackingforge-horizontal-dark.svg">
+      <source media="(prefers-reduced-motion: reduce)"
+        srcset="assets/brand/stackingforge-horizontal-light.svg">
       <source media="(prefers-color-scheme: dark)"
         srcset="assets/brand/StackingForge-Animation-dark.gif">
       <img
