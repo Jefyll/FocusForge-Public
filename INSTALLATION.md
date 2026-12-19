@@ -27,7 +27,7 @@ An SSD is recommended for a smoother experience when working with large image st
 
 Download your preferred version from the official GitHub Releases section:
 
-[**Download StackingForge – Releases**](https://github.com/Jefyll/StackingForge/releases)
+[**Download StackingForge – Releases**](https://github.com/Jefyll/StackingForge-Public/releases)
 
 Always use files distributed through the repository's official releases.
 
@@ -138,7 +138,7 @@ No additional installation is required if the downloaded version is distributed 
 
 If StackingForge still does not start or you encounter an installation problem, you can report it in the repository's **Issues** section.
 
-[**Report an issue – GitHub Issues**](https://github.com/Jefyll/StackingForge/issues)
+[**Report an issue – GitHub Issues**](https://github.com/Jefyll/StackingForge-Public/issues)
 
 ## 8. About StackingForge
 
