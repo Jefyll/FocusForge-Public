@@ -27,7 +27,7 @@ Un SSD est recommandé pour améliorer le confort de travail avec les séries vo
 
 Téléchargez la version souhaitée depuis la section officielle des publications GitHub :
 
-[**Télécharger StackingForge – Releases**](https://github.com/Jefyll/StackingForge/releases)
+[**Télécharger StackingForge – Releases**](https://github.com/Jefyll/StackingForge-Public/releases)
 
 Privilégiez toujours les fichiers distribués dans les publications officielles du dépôt.
 
@@ -138,7 +138,7 @@ Aucune installation supplémentaire n'est nécessaire si la version télécharg�
 
 Si StackingForge ne démarre toujours pas ou si vous rencontrez un problème lors de l'installation, vous pouvez le signaler dans la section **Issues** du dépôt GitHub.
 
-[**Signaler un problème – GitHub Issues**](https://github.com/Jefyll/StackingForge/issues)
+[**Signaler un problème – GitHub Issues**](https://github.com/Jefyll/StackingForge-Public/issues)
 
 ## 8. À propos de StackingForge
 
