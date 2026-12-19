@@ -1,6 +1,12 @@
 # English  · [Français](README.fr.md)
 
-# FocusForge
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/focusforge-horizontal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/focusforge-horizontal-light.svg">
+    <img alt="FocusForge" src="assets/brand/focusforge-horizontal-light.svg" width="360">
+  </picture>
+</h1>
 
 **Free focus stacking software for Windows.**
 
@@ -134,3 +140,4 @@ It does not contain the private development source code.
 ---
 
 **FocusForge – A personal project shared with the photography community.**
+
