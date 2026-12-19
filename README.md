@@ -1,11 +1,15 @@
 # English  · [Français](README.fr.md)
-
 <h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/stackingforge-horizontal-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/brand/stackingforge-horizontal-light.svg">
-    <img alt="StackingForge" src="assets/brand/stackingforge-horizontal-light.svg" width="360">
-  </picture>
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)"
+        srcset="assets/brand/StackingForge-Animation-dark.gif">
+      <img
+        src="assets/brand/StackingForge-Animation-light.gif"
+        alt="StackingForge"
+        width="600">
+    </picture>
+  </p>
 </h1>
 
 **Free focus stacking software for Windows.**
