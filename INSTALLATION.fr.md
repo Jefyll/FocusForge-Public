@@ -1,10 +1,10 @@
 ## Français · [English](INSTALLATION.md)
 
-# Installation de FocusForge
+# Installation de StackingForge
 
-Merci de votre intérêt pour FocusForge !
+Merci de votre intérêt pour StackingForge !
 
-Ce guide explique comment télécharger, installer et démarrer FocusForge sous Windows, ainsi que les procédures à suivre lorsque les protections de sécurité de Windows empêchent son lancement.
+Ce guide explique comment télécharger, installer et démarrer StackingForge sous Windows, ainsi que les procédures à suivre lorsque les protections de sécurité de Windows empêchent son lancement.
 
 ## 1. Configuration requise
 
@@ -23,11 +23,11 @@ Une quantité de mémoire supérieure est conseillée pour travailler avec des s
 
 Un SSD est recommandé pour améliorer le confort de travail avec les séries volumineuses.
 
-## 2. Télécharger FocusForge
+## 2. Télécharger StackingForge
 
 Téléchargez la version souhaitée depuis la section officielle des publications GitHub :
 
-[**Télécharger FocusForge – Releases**](https://github.com/Jefyll/FocusForge-Public/releases)
+[**Télécharger StackingForge – Releases**](https://github.com/Jefyll/StackingForge/releases)
 
 Privilégiez toujours les fichiers distribués dans les publications officielles du dépôt.
 
@@ -47,13 +47,13 @@ Lors du premier lancement, Windows peut afficher un avertissement intitulé :
 
 **« Windows a protégé votre ordinateur »**
 
-Ce message peut apparaître parce que FocusForge est une application distribuée indépendamment, qui ne dispose pas actuellement d'une signature numérique reconnue par Windows ou d'une réputation suffisante.
+Ce message peut apparaître parce que StackingForge est une application distribuée indépendamment, qui ne dispose pas actuellement d'une signature numérique reconnue par Windows ou d'une réputation suffisante.
 
 Si vous avez téléchargé l'application depuis le dépôt officiel, voici comment procéder.
 
 ### Procédure
 
-1. Lancez le fichier exécutable de FocusForge.
+1. Lancez le fichier exécutable de StackingForge.
 2. Lorsque l'avertissement SmartScreen apparaît, cliquez sur **Informations complémentaires**.
 3. Vérifiez le nom de l'application et les informations relatives à l'éditeur.
 4. Si vous avez vérifié l'origine du fichier, cliquez sur **Exécuter quand même**.
@@ -68,7 +68,7 @@ Smart App Control est une protection supplémentaire disponible sur certaines in
 
 Contrairement à SmartScreen, cette fonctionnalité peut empêcher complètement l'exécution d'une application considérée comme non fiable.
 
-Dans ce cas, Windows peut bloquer FocusForge sans proposer de bouton permettant de poursuivre le lancement.
+Dans ce cas, Windows peut bloquer StackingForge sans proposer de bouton permettant de poursuivre le lancement.
 
 ### Comment savoir si Smart App Control est activé ?
 
@@ -84,13 +84,13 @@ Vous pouvez rencontrer trois états :
 - **Activé :** Smart App Control contrôle les applications et peut bloquer celles qu'il considère comme non fiables.
 - **Désactivé :** Smart App Control n'applique plus cette protection.
 
-### Comment lancer FocusForge si Smart App Control le bloque ?
+### Comment lancer StackingForge si Smart App Control le bloque ?
 
 Smart App Control ne propose pas de liste d'exceptions permettant d'autoriser individuellement une application.
 
-Si cette protection bloque FocusForge, il n'existe donc pas de possibilité de forcer uniquement son exécution.
+Si cette protection bloque StackingForge, il n'existe donc pas de possibilité de forcer uniquement son exécution.
 
-FocusForge étant un projet gratuit, développé et distribué indépendamment, sans certificat de signature numérique payant, ce type de blocage peut se produire sur certains ordinateurs Windows 11.
+StackingForge étant un projet gratuit, développé et distribué indépendamment, sans certificat de signature numérique payant, ce type de blocage peut se produire sur certains ordinateurs Windows 11.
 
 **La seule possibilité de lancer l'application dans cette situation consiste à désactiver Smart App Control.**
 
@@ -103,14 +103,14 @@ Pour cela :
 5. Cliquez sur **Paramètres du contrôle intelligent des applications**.
 6. Sélectionnez **Désactivé**.
 7. Confirmez votre choix si Windows le demande.
-8. Redémarrez votre ordinateur si nécessaire, puis essayez de lancer FocusForge.
+8. Redémarrez votre ordinateur si nécessaire, puis essayez de lancer StackingForge.
 
 **Important :**
 - Désactiver Smart App Control réduit le niveau de protection de Windows contre les applications non fiables.
 - Selon votre version de Windows, la réactivation de cette fonctionnalité peut nécessiter une réinitialisation ou une réinstallation de Windows.
-- Nous ne recommandons pas de désactiver cette protection uniquement pour utiliser FocusForge. Cette décision vous appartient et doit être prise en connaissance de cause.
+- Nous ne recommandons pas de désactiver cette protection uniquement pour utiliser StackingForge. Cette décision vous appartient et doit être prise en connaissance de cause.
 
-Si vous préférez conserver Smart App Control activé, vous ne pourrez malheureusement pas utiliser FocusForge tant que cette protection en bloque l'exécution.
+Si vous préférez conserver Smart App Control activé, vous ne pourrez malheureusement pas utiliser StackingForge tant que cette protection en bloque l'exécution.
 
 ## 5. Antivirus et autres protections
 
@@ -118,17 +118,17 @@ D'autres logiciels antivirus peuvent également signaler ou bloquer une applicat
 
 En cas d'alerte :
 
-- Vérifiez que vous avez téléchargé FocusForge depuis le dépôt officiel.
+- Vérifiez que vous avez téléchargé StackingForge depuis le dépôt officiel.
 - Vérifiez que le fichier correspond bien à la publication souhaitée.
 - Consultez les détails de l'alerte dans votre logiciel de sécurité.
 - Ne désactivez pas votre antivirus pour contourner une alerte.
 - Ne restaurez pas un fichier mis en quarantaine sans avoir vérifié son origine et sa fiabilité.
 
-## 6. Démarrer FocusForge
+## 6. Démarrer StackingForge
 
 Une fois les éventuels avertissements de sécurité traités :
 
-1. Ouvrez le dossier contenant FocusForge.
+1. Ouvrez le dossier contenant StackingForge.
 2. Lancez le fichier exécutable de l'application.
 3. Attendez le chargement de l'interface.
 
@@ -136,16 +136,17 @@ Aucune installation supplémentaire n'est nécessaire si la version télécharg�
 
 ## 7. Signaler un problème
 
-Si FocusForge ne démarre toujours pas ou si vous rencontrez un problème lors de l'installation, vous pouvez le signaler dans la section **Issues** du dépôt GitHub.
+Si StackingForge ne démarre toujours pas ou si vous rencontrez un problème lors de l'installation, vous pouvez le signaler dans la section **Issues** du dépôt GitHub.
 
-[**Signaler un problème – GitHub Issues**](https://github.com/Jefyll/FocusForge-Public/issues)
+[**Signaler un problème – GitHub Issues**](https://github.com/Jefyll/StackingForge/issues)
 
-## 8. À propos de FocusForge
+## 8. À propos de StackingForge
 
-FocusForge est un projet développé initialement pour un usage personnel et partagé librement avec la communauté.
+StackingForge est un projet développé initialement pour un usage personnel et partagé librement avec la communauté.
 
 Il est proposé gratuitement, sans garantie de disponibilité, de compatibilité universelle ou de support.
 
 Les améliorations, corrections et nouvelles fonctionnalités sont réalisées sur le temps libre du développeur, en fonction du temps et des possibilités disponibles.
 
-Merci de votre intérêt et de votre contribution à l'amélioration de FocusForge !
+Merci de votre intérêt et de votre contribution à l'amélioration de StackingForge !
+

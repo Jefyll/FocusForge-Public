@@ -2,15 +2,15 @@
 
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/focusforge-horizontal-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/brand/focusforge-horizontal-light.svg">
-    <img alt="FocusForge" src="assets/brand/focusforge-horizontal-light.svg" width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/stackingforge-horizontal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/stackingforge-horizontal-light.svg">
+    <img alt="StackingForge" src="assets/brand/stackingforge-horizontal-light.svg" width="360">
   </picture>
 </h1>
 
 **Free focus stacking software for Windows.**
 
-FocusForge is an application designed to combine multiple photographs taken at different focus distances to produce an image with an extended depth of field.
+StackingForge is an application designed to combine multiple photographs taken at different focus distances to produce an image with an extended depth of field.
 
 It is intended for macro photography, product photography and landscape photography, as well as any other situation where focus stacking may be useful.
 
@@ -18,13 +18,13 @@ It is intended for macro photography, product photography and landscape photogra
 
 ## About the project
 
-FocusForge originally started as a personal project, developed to meet my own focus stacking needs.
+StackingForge originally started as a personal project, developed to meet my own focus stacking needs.
 
 As the project evolved, I decided to share it free of charge with other photographers who might find it useful.
 
 It is an independent project, developed by a single person in their spare time. It is neither a commercial product nor a professional software development project.
 
-I share FocusForge in the hope that other photographers will enjoy using it and may find it useful in their own photographic work.
+I share StackingForge in the hope that other photographers will enjoy using it and may find it useful in their own photographic work.
 
 There is no company or development team behind this project. Development, maintenance and support depend entirely on the time I have available and my personal circumstances.
 
@@ -40,7 +40,7 @@ The project will evolve depending on available time, circumstances and the feedb
 
 ## Features
 
-FocusForge currently offers the following features:
+StackingForge currently offers the following features:
 
 ### Focus stacking
 
@@ -88,7 +88,7 @@ Features and camera compatibility may vary depending on the version and hardware
 
 ## Versions and downloads
 
-This public repository provides access to different versions of FocusForge, including both stable and beta releases.
+This public repository provides access to different versions of StackingForge, including both stable and beta releases.
 
 Stable releases are intended for regular use. Beta releases allow users to try improvements, new features or fixes before they may be included in a stable release.
 
@@ -102,7 +102,7 @@ Please read the release notes before installing a new version to learn about cha
 
 ## Feedback and discussions
 
-User feedback helps improve FocusForge over time.
+User feedback helps improve StackingForge over time.
 
 Whether you want to report an issue, suggest an improvement, request a feature or simply share your experience, your input is welcome.
 
@@ -115,7 +115,7 @@ The main goal is to gradually improve the software, fix identified issues and, w
 
 When reporting an issue, the following information may be helpful:
 
-- FocusForge version.
+- StackingForge version.
 - Windows version.
 - Camera and lens, if relevant.
 - Number and format of source images.
@@ -133,11 +133,12 @@ The application is available in French and English.
 
 ## Project repository
 
-This public repository is dedicated to distributing stable and beta releases of FocusForge, providing user information and facilitating discussions with the community.
+This public repository is dedicated to distributing stable and beta releases of StackingForge, providing user information and facilitating discussions with the community.
 
 It does not contain the private development source code.
 
 ---
 
-**FocusForge – A personal project shared with the photography community.**
+**StackingForge – A personal project shared with the photography community.**
+
 
